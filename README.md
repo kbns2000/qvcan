@@ -11,6 +11,8 @@ guest (QEMU x86_64, run `20261127-131315`, raw log in `results/`):
 | `write()` to `read()` latency | **p50 295 us, p99 969 us** on an emulated CPU; **~101,000 frames/s** |
 | Guest to host over UDP | **50 of 50** frames round-tripped, p50 3.4 ms |
 
+**Demo video (108 s):** https://youtu.be/Jx0nGlBVaaI (file: [`docs/media/qvcan_demo.mp4`](docs/media/qvcan_demo.mp4)); every number in it is parsed from the guest's console log.
+
 qvcan is a resource manager for QNX 8.0 that provides virtual CAN buses as
 `/dev/vcan0`, `/dev/vcan1`, ... Every `open()` is one node on the bus;
 `write()` queues frames and `read()` returns the frames other nodes sent.

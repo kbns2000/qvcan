@@ -8,7 +8,7 @@ developed and tested without hardware.
 
 **Category:** the low-level / system software category of the form
 
-**Video:** (YouTube link)
+**Video:** https://youtu.be/Jx0nGlBVaaI
 
 **Repository:** https://github.com/kbns2000/qvcan
 
